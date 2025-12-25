@@ -2,7 +2,6 @@
 
 LiteClassRoom is a production-grade, audio-only online classroom platform designed for low-bandwidth environments. It enables peer-to-peer audio communication using WebRTC and temporary material sharing using MongoDB.
 
-![Active Room](/home/navin-fedora/.gemini/antigravity/brain/b61fe181-476e-4399-b2df-15300e58da68/test_create_room_1766668162632.webp)
 
 ## Features
 
